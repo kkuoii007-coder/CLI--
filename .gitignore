@@ -1,0 +1,35 @@
+# Секреты и окружение
+.env
+.venv/
+venv/
+env/
+
+# Состояние приложения и логи
+.realestate_state.json
+realestate_cli.log
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Инструменты тестирования/линтинга
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
